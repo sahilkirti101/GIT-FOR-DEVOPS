@@ -1,0 +1,23 @@
+                                                  
+  11 rm testing.py                                                                                                                                                        
+  19 gitinit                                                   
+  20 git init                                                  
+  21 dir                                                       
+  22 clear                                                     
+  23 git init                                                  
+  24 git status                                                
+  25 ls                                                        
+  26 dir                                                       
+  27 git status                                                
+  28 git add testing.py                                        
+  29 git status                                                
+  30 git rm --cached                                           
+  31 git status                                                
+  32 git rm --cached testing.py                                
+  33 git status                                                
+  34 git add .                                                                                    
+  36 git commit -m "added testing files"                                                         
+  38 rm testing.py                                             
+  39 git status                                                
+  40 git restore testing.py                                                                                   
+   clear                                                     
